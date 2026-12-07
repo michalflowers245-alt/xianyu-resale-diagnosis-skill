@@ -39,4 +39,4 @@ Skill 会先给结论，再解释可能机制和风险，最后列出一到三�
 
 ## 反馈与许可
 
-请通过 [GitHub Issues](https://github.com/michalflowers245-alt/xianyu-resale-diagnosis-skill/issues) 提交可复现的问题，并避免附带账号或买家个人信息。MIT 仅覆盖原创 Skill 指令与原创分析；原帖、原作及其媒体不包含在许可范围。具体文本见 [LICENSE](LICENSE)，详见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
+请通过 [GitHub Issues](https://github.com/michalflowers245-alt/xianyu-resale-diagnosis-skill/issues) 提交可复现的问题，并避免附带账号或买家个人信息。提交修改前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [设计参考](DESIGN_REFERENCES.md)。MIT 仅覆盖原创 Skill 指令与原创分析；原帖、原作及其媒体不包含在许可范围。具体文本见 [LICENSE](LICENSE)，详见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。维护历史见 [CHANGELOG.md](CHANGELOG.md)。
