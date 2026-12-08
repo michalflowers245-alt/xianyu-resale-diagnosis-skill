@@ -25,7 +25,7 @@
 
 ## 限制、反馈与许可
 
-平台规则会变化，执行前请查看闲鱼当前规则和后台提示。Skill 不保证收入、不提供法律或投资建议，不协助欺诈或违规操作。通过 [GitHub Issues](https://github.com/michalflowers245-alt/xianyu-resale-diagnosis-skill/issues) 提交问题，维护规则见 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [CHANGELOG.md](CHANGELOG.md)。MIT 适用范围见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
+平台规则会变化，执行前请查看闲鱼当前规则和后台提示。Skill 不保证收入、不提供法律或投资建议，不协助欺诈或违规操作。通过 [GitHub Issues](https://github.com/michalflowers245-alt/xianyu-resale-diagnosis-skill/issues) 提交问题，维护规则见 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [CHANGELOG.md](CHANGELOG.md)。MIT 适用范围见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)，同类项目与借鉴点见 [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md)。
 
 ## 公开版本说明
 

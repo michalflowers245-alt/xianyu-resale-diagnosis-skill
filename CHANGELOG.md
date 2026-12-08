@@ -13,3 +13,7 @@ Skill 与参考资料的完整演进见 Git 提交历史；本文件记录用户
 - Reworked the Skill as a general marketplace operations diagnostic based on user-provided business facts.
 - Removed the third-party-derived methodology compilation from the current `main` tree because redistribution permission was not documented.
 - Preserved Git history; earlier commits may still contain the previous file.
+
+## 2026-12-08 README navigation
+
+- Linked the design-reference record from the project homepage and aligned the reference notes with the current generic Skill scope.
