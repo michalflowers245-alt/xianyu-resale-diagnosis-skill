@@ -40,3 +40,7 @@ Skill 会先给结论，再解释可能机制和风险，最后列出一到三�
 ## 反馈与许可
 
 请通过 [GitHub Issues](https://github.com/michalflowers245-alt/xianyu-resale-diagnosis-skill/issues) 提交可复现的问题，并避免附带账号或买家个人信息。提交修改前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [设计参考](DESIGN_REFERENCES.md)。MIT 仅覆盖原创 Skill 指令与原创分析；原帖、原作及其媒体不包含在许可范围。具体文本见 [LICENSE](LICENSE)，详见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。维护历史见 [CHANGELOG.md](CHANGELOG.md)。
+
+## 当前公开整理材料复核（2026-12-08）
+
+当前公开分支包含 `动物园园长闲鱼方法论.md`，文件说明其从约 1000 条 X 公开帖中提炼，闲鱼相关约 197 条，并链接到原帖。仓库没有记录允许公开再分发这份整理材料的授权，因此许可状态按**未核实**处理；文件仍可从 GitHub 下载，且不受 MIT 覆盖。`LICENSE-SCOPE.md` 是范围说明，不构成授权。确认相关权利和许可前，请勿复用或再发布；若无法确认，后续公开版应移除或替换该文件。此次没有改动方法论材料或 Skill。
